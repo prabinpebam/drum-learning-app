@@ -36,4 +36,5 @@ export interface PracticeStats {
   currentStreak: number;   // consecutive days
   longestStreak: number;
   practiceDays: string[];  // ISO date strings
+  practiceByDay: Record<string, number>; // "YYYY-MM-DD" → total durationMs
 }

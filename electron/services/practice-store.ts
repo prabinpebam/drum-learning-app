@@ -57,9 +57,13 @@ export function getPracticeStats(): PracticeStats {
   const sessions = store.get('sessions', []);
   const progress = store.get('progress', {});
 
-  const practiceDays = [...new Set(
-    sessions.map((s) => s.date.slice(0, 10))
-  )].sort();
+  const practiceByDay: Record<string, number> = {};
+  for (const s of sessions) {
+    const day = s.date.slice(0, 10);
+    practiceByDay[day] = (practiceByDay[day] || 0) + s.durationMs;
+  }
+
+  const practiceDays = Object.keys(practiceByDay).sort();
 
   const totalPracticeMs = sessions.reduce((sum, s) => sum + s.durationMs, 0);
 
@@ -101,6 +105,7 @@ export function getPracticeStats(): PracticeStats {
     currentStreak,
     longestStreak,
     practiceDays,
+    practiceByDay,
   };
 }
 

@@ -47,6 +47,7 @@ import {
   getPracticeHistory,
   getRudimentProgress,
   getAllRudimentProgress,
+  getPracticeStats,
 } from '../../../electron/services/practice-store';
 import type { PracticeSession } from '../../../src/types/practice';
 
@@ -114,5 +115,29 @@ describe('Practice Store', () => {
 
     const progress = getRudimentProgress('single-stroke-roll');
     expect(progress!.bestAccuracy).toBe(95);
+  });
+
+  it('should return practiceByDay aggregating durationMs per day', () => {
+    // Sessions from above are all on 2026-02-21
+    const stats = getPracticeStats();
+    expect(stats.practiceByDay).toBeDefined();
+    expect(stats.practiceByDay['2026-02-21']).toBeGreaterThan(0);
+    // Should sum all sessions on that day (3 sessions × 120000ms = 360000ms)
+    expect(stats.practiceByDay['2026-02-21']).toBe(360000);
+  });
+
+  it('should aggregate practiceByDay across multiple days', () => {
+    savePracticeSession({
+      ...mockSession,
+      id: 'test-session-4',
+      date: '2026-02-20T14:00:00.000Z',
+      durationMs: 60000,
+    });
+
+    const stats = getPracticeStats();
+    expect(stats.practiceByDay['2026-02-20']).toBe(60000);
+    expect(stats.practiceByDay['2026-02-21']).toBe(360000);
+    expect(stats.practiceDays).toContain('2026-02-20');
+    expect(stats.practiceDays).toContain('2026-02-21');
   });
 });

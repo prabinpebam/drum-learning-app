@@ -77,7 +77,7 @@ async function initDashboard(): Promise<void> {
 
   renderStats(stats);
   renderRecentSessions(sessions);
-  renderHeatMap(stats.practiceDays);
+  renderHeatMap(stats.practiceByDay);
 
   // Quick action buttons
   document.querySelectorAll('.dashboard__quick-btn').forEach((btn) => {
@@ -132,28 +132,106 @@ function renderRecentSessions(sessions: PracticeSession[]): void {
     .join('');
 }
 
-function renderHeatMap(practiceDays: string[]): void {
+export function renderHeatMap(practiceByDay: Record<string, number>): void {
   const container = document.getElementById('practice-heatmap');
   if (!container) return;
 
-  const daySet = new Set(practiceDays);
   const today = new Date();
-  const cells: string[] = [];
+  today.setHours(0, 0, 0, 0);
+  const todayStr = formatISODate(today);
 
-  // Show last 12 weeks (84 days)
-  for (let i = 83; i >= 0; i--) {
-    const date = new Date(today);
-    date.setDate(date.getDate() - i);
-    const dateStr = date.toISOString().slice(0, 10);
-    const practiced = daySet.has(dateStr);
+  // Find start date: go back ~52 weeks from today, then rewind to nearest Sunday
+  const start = new Date(today);
+  start.setDate(start.getDate() - 52 * 7);
+  start.setDate(start.getDate() - start.getDay()); // rewind to Sunday
 
-    cells.push(
-      `<div class="dashboard__heatmap-cell ${practiced ? 'dashboard__heatmap-cell--active' : ''}"
-        title="${dateStr}${practiced ? ' (practiced)' : ''}"></div>`
-    );
+  // Build month labels — check which month starts in each week column
+  const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  const monthLabels: { col: number; label: string }[] = [];
+  let lastMonth = -1;
+  const weekDate = new Date(start);
+  for (let col = 0; col < 53; col++) {
+    // Check each day in this week column for a new month
+    for (let row = 0; row < 7; row++) {
+      const d = new Date(weekDate);
+      d.setDate(d.getDate() + row);
+      if (d > today) break;
+      if (d.getMonth() !== lastMonth) {
+        lastMonth = d.getMonth();
+        monthLabels.push({ col, label: monthNames[lastMonth] });
+        break;
+      }
+    }
+    weekDate.setDate(weekDate.getDate() + 7);
   }
 
-  container.innerHTML = `<div class="dashboard__heatmap-grid">${cells.join('')}</div>`;
+  // Build grid cells (53 cols × 7 rows, column-first via CSS grid-auto-flow: column)
+  const cells: string[] = [];
+  const dayNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  for (let col = 0; col < 53; col++) {
+    for (let row = 0; row < 7; row++) {
+      const d = new Date(start);
+      d.setDate(d.getDate() + col * 7 + row);
+      const dateStr = formatISODate(d);
+
+      if (d > today) {
+        // Future date — empty placeholder
+        cells.push('<div class="dashboard__heatmap-cell dashboard__heatmap-cell--empty"></div>');
+        continue;
+      }
+
+      const durationMs = practiceByDay[dateStr] || 0;
+      const minutes = Math.floor(durationMs / 60000);
+      const level = getIntensityLevel(minutes);
+      const levelClass = level > 0 ? ` dashboard__heatmap-cell--level-${level}` : '';
+      const tooltip = minutes > 0
+        ? `${minutes} min on ${dayNames[d.getDay()]}, ${monthNames[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`
+        : `No practice on ${dayNames[d.getDay()]}, ${monthNames[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`;
+
+      cells.push(`<div class="dashboard__heatmap-cell${levelClass}" title="${tooltip}"></div>`);
+    }
+  }
+
+  // Month labels row
+  const monthsHtml = monthLabels
+    .map((m) => `<span class="dashboard__heatmap-month" style="grid-column: ${m.col + 1}">${m.label}</span>`)
+    .join('');
+
+  // Day-of-week labels (Mon, Wed, Fri — rows 2, 4, 6 in 0-indexed grid)
+  const dayLabelsHtml = `
+    <div class="dashboard__heatmap-days">
+      <span></span>
+      <span>Mon</span>
+      <span></span>
+      <span>Wed</span>
+      <span></span>
+      <span>Fri</span>
+      <span></span>
+    </div>
+  `;
+
+  container.innerHTML = `
+    <div class="dashboard__heatmap-months">${monthsHtml}</div>
+    <div class="dashboard__heatmap-body">
+      ${dayLabelsHtml}
+      <div class="dashboard__heatmap-grid">${cells.join('')}</div>
+    </div>
+  `;
+}
+
+export function getIntensityLevel(minutes: number): number {
+  if (minutes <= 0) return 0;
+  if (minutes < 15) return 1;
+  if (minutes < 30) return 2;
+  if (minutes < 60) return 3;
+  return 4;
+}
+
+export function formatISODate(d: Date): string {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
 }
 
 function formatDuration(ms: number): string {

@@ -1,0 +1,77 @@
+/* ========================================
+   TE Light Theme — Teenage Engineering Inspired
+   ======================================== */
+
+:root[data-theme="te-light"] {
+  /* --- Backgrounds --- */
+  --bg-base:       #F0F0EF;
+  --bg-surface:    #FFFFFF;
+  --bg-elevated:   #FFFFFF;
+  --bg-overlay:    #FFFFFF;
+  --bg-hover:      #E5E5E5;
+  --bg-active:     #D8D8D8;
+
+  /* --- Text --- */
+  --text-primary:   #0F0E12;
+  --text-secondary: #555560;
+  --text-tertiary:  #8A8A94;
+  --text-disabled:  #B0B0BA;
+
+  /* --- Borders --- */
+  --border-default: #D8D8D8;
+  --border-strong:  #B0B0BA;
+  --border-focus:   #F26200;
+
+  /* --- Accent --- */
+  --accent-primary:       #F26200;
+  --accent-primary-hover: #E55A00;
+  --accent-primary-dim:   #CC5200;
+
+  /* --- Functional Colors --- */
+  --color-success:     #1AA167;
+  --color-success-dim: #148050;
+  --color-warning:     #FFC003;
+  --color-warning-dim: #CC9900;
+  --color-error:       #CE2021;
+  --color-error-dim:   #A01A1A;
+  --color-info:        #1270B8;
+  --color-info-dim:    #0E5A94;
+
+  /* --- Encoder Colors --- */
+  --te-blue:   #00D5F4;
+  --te-green:  #00F44E;
+  --te-orange: #F26200;
+  --te-white:  #FFFFF6;
+
+  /* --- Drum Channel Colors (TE-adjusted) --- */
+  --drum-kick:     #F26200;
+  --drum-snare:    #00D5F4;
+  --drum-hihat:    #FFC003;
+  --drum-tom-high: #1AA167;
+  --drum-tom-mid:  #CE2021;
+  --drum-tom-low:  #9370DB;
+  --drum-crash:    #CE2021;
+  --drum-ride:     #1270B8;
+  --drum-aux:      #BDBDBD;
+
+  /* --- Input --- */
+  --input-bg:          #FFFFFF;
+  --input-border:      #D8D8D8;
+  --input-focus:       #F26200;
+  --input-text:        #0F0E12;
+  --input-placeholder: #8A8A94;
+
+  /* --- Scrollbar --- */
+  --scrollbar-track:       #F0F0EF;
+  --scrollbar-thumb:       #C0C0CA;
+  --scrollbar-thumb-hover: #A0A0AA;
+
+  /* --- Misc --- */
+  --text-on-accent: #FFFFFF;
+  --shadow-color:   rgba(0, 0, 0, 0.12);
+  --focus-ring-color: rgba(242, 98, 0, 0.2);
+
+  /* Step sequencer stays dark */
+  --sequencer-bg:   #0F0E12;
+  --sequencer-text: #E5E5E5;
+}

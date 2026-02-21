@@ -1,6 +1,9 @@
 import './styles/tokens.css';
 import './styles/theme-dark.css';
 import './styles/theme-light.css';
+import './styles/theme-te-dark.css';
+import './styles/theme-te-light.css';
+import './styles/te-overrides.css';
 import './styles/global.css';
 import './styles/pages.css';
 import './styles/components.css';
@@ -22,7 +25,7 @@ import { toggleShortcutsOverlay } from './components/shortcuts-overlay';
 
 // --- Theme Management ---
 
-function setTheme(theme: 'dark' | 'light'): void {
+function setTheme(theme: string): void {
   document.documentElement.setAttribute('data-theme', theme);
 }
 
@@ -49,7 +52,9 @@ function setupThemeToggle(): void {
 
   toggle.addEventListener('click', async () => {
     const current = document.documentElement.getAttribute('data-theme');
-    const next = current === 'dark' ? 'light' : 'dark';
+    const cycle = ['dark', 'light', 'te-dark', 'te-light'] as const;
+    const idx = cycle.indexOf(current as typeof cycle[number]);
+    const next = cycle[(idx + 1) % cycle.length];
     setTheme(next);
 
     const settings = await window.electronAPI.getSettings();
@@ -69,7 +74,8 @@ function setupThemeToggle(): void {
 function updateThemeToggleIcon(): void {
   const toggle = document.getElementById('theme-toggle');
   if (!toggle) return;
-  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  const theme = document.documentElement.getAttribute('data-theme');
+  const isDark = theme === 'dark' || theme === 'te-dark';
   toggle.textContent = isDark ? '☀' : '☾';
   toggle.setAttribute(
     'aria-label',

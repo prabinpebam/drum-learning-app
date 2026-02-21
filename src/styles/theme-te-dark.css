@@ -1,0 +1,73 @@
+/* ========================================
+   TE Dark Theme — Teenage Engineering Inspired
+   ======================================== */
+
+:root[data-theme="te-dark"] {
+  /* --- Backgrounds --- */
+  --bg-base:       #0F0E12;
+  --bg-surface:    #1A1A20;
+  --bg-elevated:   #252530;
+  --bg-overlay:    #30303C;
+  --bg-hover:      #3A3A48;
+  --bg-active:     #454554;
+
+  /* --- Text --- */
+  --text-primary:   #E5E5E5;
+  --text-secondary: #A0A0AA;
+  --text-tertiary:  #6E6E7A;
+  --text-disabled:  #4A4A55;
+
+  /* --- Borders --- */
+  --border-default: #2A2A35;
+  --border-strong:  #454554;
+  --border-focus:   #F26200;
+
+  /* --- Accent (TE Orange) --- */
+  --accent-primary:       #F26200;
+  --accent-primary-hover: #FF7A1A;
+  --accent-primary-dim:   #CC5200;
+
+  /* --- Functional Colors (TE Mode Colors) --- */
+  --color-success:     #1AA167;
+  --color-success-dim: #148050;
+  --color-warning:     #FFC003;
+  --color-warning-dim: #CC9900;
+  --color-error:       #CE2021;
+  --color-error-dim:   #A01A1A;
+  --color-info:        #1270B8;
+  --color-info-dim:    #0E5A94;
+
+  /* --- Encoder Colors --- */
+  --te-blue:   #00D5F4;
+  --te-green:  #00F44E;
+  --te-orange: #F26200;
+  --te-white:  #FFFFF6;
+
+  /* --- Drum Channel Colors (TE-adjusted) --- */
+  --drum-kick:     #F26200;
+  --drum-snare:    #00D5F4;
+  --drum-hihat:    #FFC003;
+  --drum-tom-high: #1AA167;
+  --drum-tom-mid:  #CE2021;
+  --drum-tom-low:  #9370DB;
+  --drum-crash:    #CE2021;
+  --drum-ride:     #1270B8;
+  --drum-aux:      #BDBDBD;
+
+  /* --- Input --- */
+  --input-bg:          #1A1A20;
+  --input-border:      #2A2A35;
+  --input-focus:       #F26200;
+  --input-text:        #E5E5E5;
+  --input-placeholder: #6E6E7A;
+
+  /* --- Scrollbar --- */
+  --scrollbar-track:       #0F0E12;
+  --scrollbar-thumb:       #30303C;
+  --scrollbar-thumb-hover: #454554;
+
+  /* --- Misc --- */
+  --text-on-accent: #FFFFFF;
+  --shadow-color:   rgba(0, 0, 0, 0.6);
+  --focus-ring-color: rgba(242, 98, 0, 0.25);
+}

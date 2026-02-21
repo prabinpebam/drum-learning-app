@@ -36,7 +36,7 @@ export interface PracticeDefaults {
 }
 
 export interface GeneralSettings {
-  theme: 'dark' | 'light' | 'system';
+  theme: 'dark' | 'light' | 'system' | 'te-dark' | 'te-light';
   onboardingComplete: boolean;
   experienceLevel: 'beginner' | 'some-experience' | 'returning' | null;
   goals: string[];

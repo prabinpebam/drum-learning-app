@@ -20,6 +20,8 @@ export function renderSettingsPage(container: HTMLElement): void {
               <option value="dark">Dark</option>
               <option value="light">Light</option>
               <option value="system">System</option>
+              <option value="te-dark">TE Dark</option>
+              <option value="te-light">TE Light</option>
             </select>
           </div>
         </section>
@@ -223,7 +225,7 @@ function populateForm(settings: UserSettings): void {
 }
 
 function extractFormData(): UserSettings {
-  const currentTheme = getVal('settings-theme') as 'dark' | 'light' | 'system';
+  const currentTheme = getVal('settings-theme') as 'dark' | 'light' | 'system' | 'te-dark' | 'te-light';
   const metronome = document.getElementById('settings-metronome') as HTMLInputElement;
 
   return {

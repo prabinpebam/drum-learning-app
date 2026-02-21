@@ -13,7 +13,7 @@ describe('Settings Page Logic', () => {
         ...DEFAULT_SETTINGS,
         general: {
           ...DEFAULT_SETTINGS.general,
-          theme: formData.theme as 'dark' | 'light' | 'system',
+          theme: formData.theme as UserSettings['general']['theme'],
         },
       };
 

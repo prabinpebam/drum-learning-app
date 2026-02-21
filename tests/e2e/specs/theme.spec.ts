@@ -9,10 +9,12 @@ test.describe('Theme Toggle', () => {
     expect(theme).toBe('light');
   });
 
-  test('should switch back to dark theme on second click', async ({ mainWindow }) => {
+  test('should cycle back to dark theme after full toggle cycle', async ({ mainWindow }) => {
     const themeToggle = mainWindow.locator('#theme-toggle');
     await themeToggle.click(); // dark → light
-    await themeToggle.click(); // light → dark
+    await themeToggle.click(); // light → te-dark
+    await themeToggle.click(); // te-dark → te-light
+    await themeToggle.click(); // te-light → dark
 
     const theme = await mainWindow.getAttribute('html', 'data-theme');
     expect(theme).toBe('dark');

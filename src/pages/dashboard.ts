@@ -47,6 +47,14 @@ export function renderDashboardPage(container: HTMLElement): void {
           </div>
         </section>
 
+        <!-- Practice Heat Map -->
+        <section class="card dashboard__section">
+          <h2 class="dashboard__section-title">
+            <i class="fas fa-calendar-check"></i> Practice Calendar
+          </h2>
+          <div id="practice-heatmap" class="dashboard__heatmap"></div>
+        </section>
+
         <!-- Recent Sessions -->
         <section class="card dashboard__section">
           <h2 class="dashboard__section-title">
@@ -55,14 +63,6 @@ export function renderDashboardPage(container: HTMLElement): void {
           <div id="recent-sessions" class="dashboard__sessions">
             <p class="dashboard__empty">No practice sessions yet. Start practicing!</p>
           </div>
-        </section>
-
-        <!-- Practice Heat Map -->
-        <section class="card dashboard__section">
-          <h2 class="dashboard__section-title">
-            <i class="fas fa-calendar-check"></i> Practice Calendar
-          </h2>
-          <div id="practice-heatmap" class="dashboard__heatmap"></div>
         </section>
       </div>
     </div>

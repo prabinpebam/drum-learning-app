@@ -720,14 +720,14 @@
 
 .dashboard__heatmap-grid {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
+  grid-template-columns: repeat(12, 14px);
   gap: 3px;
 }
 
 .dashboard__heatmap-cell {
-  width: 100%;
-  aspect-ratio: 1;
-  background: var(--gray-800);
+  width: 14px;
+  height: 14px;
+  background: var(--bg-base);
   border-radius: var(--radius-1);
 }
 

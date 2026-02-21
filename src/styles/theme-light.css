@@ -1,0 +1,52 @@
+/* ========================================
+   Light Theme
+   ======================================== */
+
+:root[data-theme="light"] {
+  --bg-base:       #F2F2F5;
+  --bg-surface:    #FFFFFF;
+  --bg-elevated:   #FFFFFF;
+  --bg-overlay:    #FFFFFF;
+  --bg-hover:      #E8E8ED;
+  --bg-active:     #DDDDE2;
+
+  --text-primary:   #1A1A22;
+  --text-secondary: #555566;
+  --text-tertiary:  #888899;
+  --text-disabled:  #AAAABB;
+
+  --border-default: #DDDDE2;
+  --border-strong:  #CCCCDD;
+  --border-focus:   var(--orange-600);
+
+  --accent-primary:       var(--orange-600);
+  --accent-primary-hover: var(--orange-500);
+  --accent-primary-dim:   var(--orange-700);
+
+  --color-success:     var(--green-500);
+  --color-success-dim: var(--green-600);
+  --color-warning:     var(--yellow-500);
+  --color-warning-dim: var(--yellow-600);
+  --color-error:       var(--red-500);
+  --color-error-dim:   var(--red-600);
+  --color-info:        var(--blue-500);
+  --color-info-dim:    var(--blue-600);
+
+  --scrollbar-track:       #F0F0F4;
+  --scrollbar-thumb:       #CCCCDD;
+  --scrollbar-thumb-hover: #AAAABB;
+
+  --text-on-accent: #FFFFFF;
+  --shadow-color:   rgba(0, 0, 0, 0.15);
+  --focus-ring-color: rgba(229, 90, 32, 0.2);
+
+  --input-bg:          #FFFFFF;
+  --input-border:      #CCCCDD;
+  --input-focus:       var(--orange-600);
+  --input-text:        #1A1A22;
+  --input-placeholder: #888899;
+
+  /* Step sequencer stays dark even in light theme */
+  --sequencer-bg:   var(--gray-950);
+  --sequencer-text: var(--gray-50);
+}

@@ -1,0 +1,1740 @@
+[
+  {
+    "id": "single-stroke-roll",
+    "name": "Single Stroke Roll",
+    "category": "roll",
+    "number": 1,
+    "difficulty": 1,
+    "description": "Alternating single strokes between hands, played evenly.",
+    "sticking": "RLRL RLRL RLRL RLRL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "single-stroke-four",
+    "name": "Single Stroke Four",
+    "category": "roll",
+    "number": 2,
+    "difficulty": 1,
+    "description": "Four alternating single strokes played as triplets with an accent on the first note.",
+    "sticking": "RLRL LRLR",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "single-stroke-seven",
+    "name": "Single Stroke Seven",
+    "category": "roll",
+    "number": 3,
+    "difficulty": 1,
+    "description": "Seven alternating single strokes, typically played as a six-note group plus one accented note.",
+    "sticking": "RLRLRLR LRLRLRL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "multiple-bounce-roll",
+    "name": "Multiple Bounce Roll",
+    "category": "roll",
+    "number": 4,
+    "difficulty": 2,
+    "description": "Also known as the buzz roll. Multiple bounces on each stroke creating a sustained sound.",
+    "sticking": "RRLLRRLL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": true }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": true }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 100
+    }
+  },
+  {
+    "id": "triple-stroke-roll",
+    "name": "Triple Stroke Roll",
+    "category": "roll",
+    "number": 5,
+    "difficulty": 2,
+    "description": "Three strokes per hand, alternating. Each hand plays three even bounces.",
+    "sticking": "RRRLLL RRRLLL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "double-stroke-open-roll",
+    "name": "Double Stroke Open Roll",
+    "category": "roll",
+    "number": 6,
+    "difficulty": 1,
+    "description": "Two strokes per hand, alternating evenly. The foundation of most rudimental drumming.",
+    "sticking": "RRLL RRLL RRLL RRLL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "five-stroke-roll",
+    "name": "Five Stroke Roll",
+    "category": "roll",
+    "number": 7,
+    "difficulty": 1,
+    "description": "Two double strokes followed by one accented single stroke. A fundamental building block.",
+    "sticking": "RRLLR LLRRL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "six-stroke-roll",
+    "name": "Six Stroke Roll",
+    "category": "roll",
+    "number": 8,
+    "difficulty": 2,
+    "description": "Two accented single strokes surrounding two double strokes, played in a triplet feel.",
+    "sticking": "RLLRRL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "seven-stroke-roll",
+    "name": "Seven Stroke Roll",
+    "category": "roll",
+    "number": 9,
+    "difficulty": 2,
+    "description": "Three double strokes followed by one accented single stroke.",
+    "sticking": "RRLLRRL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "nine-stroke-roll",
+    "name": "Nine Stroke Roll",
+    "category": "roll",
+    "number": 10,
+    "difficulty": 2,
+    "description": "Four double strokes followed by one accented single stroke.",
+    "sticking": "RRLLRRLLR",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "ten-stroke-roll",
+    "name": "Ten Stroke Roll",
+    "category": "roll",
+    "number": 11,
+    "difficulty": 2,
+    "description": "Four double strokes followed by two accented single strokes.",
+    "sticking": "RRLLRRLLRL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "eleven-stroke-roll",
+    "name": "Eleven Stroke Roll",
+    "category": "roll",
+    "number": 12,
+    "difficulty": 2,
+    "description": "Five double strokes followed by one accented single stroke.",
+    "sticking": "RRLLRRLLRRL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "thirteen-stroke-roll",
+    "name": "Thirteen Stroke Roll",
+    "category": "roll",
+    "number": 13,
+    "difficulty": 2,
+    "description": "Six double strokes followed by one accented single stroke.",
+    "sticking": "RRLLRRLLRRLLR",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "fifteen-stroke-roll",
+    "name": "Fifteen Stroke Roll",
+    "category": "roll",
+    "number": 14,
+    "difficulty": 2,
+    "description": "Seven double strokes followed by one accented single stroke.",
+    "sticking": "RRLLRRLLRRLLRRL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "seventeen-stroke-roll",
+    "name": "Seventeen Stroke Roll",
+    "category": "roll",
+    "number": 15,
+    "difficulty": 3,
+    "description": "Eight double strokes followed by one accented single stroke. Fills an entire bar.",
+    "sticking": "RRLLRRLLRRLLRRLLR",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "flam",
+    "name": "Flam",
+    "category": "flam",
+    "number": 16,
+    "difficulty": 1,
+    "description": "A grace note followed immediately by a primary stroke. The two notes sound almost simultaneously.",
+    "sticking": "lR rL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 8,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "flam-accent",
+    "name": "Flam Accent",
+    "category": "flam",
+    "number": 17,
+    "difficulty": 2,
+    "description": "A flam followed by two unaccented tap strokes, played in triplet feel.",
+    "sticking": "lR L R rL R L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "flam-tap",
+    "name": "Flam Tap",
+    "category": "flam",
+    "number": 18,
+    "difficulty": 2,
+    "description": "A flam followed by an unaccented tap with the same hand as the primary note.",
+    "sticking": "lR R rL L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "flamacue",
+    "name": "Flamacue",
+    "category": "flam",
+    "number": 19,
+    "difficulty": 3,
+    "description": "An accented note, two taps, a flam, and a tap. A challenging accent pattern.",
+    "sticking": "lR L R lR L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        [],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "flam-paradiddle",
+    "name": "Flam Paradiddle",
+    "category": "flam",
+    "number": 20,
+    "difficulty": 2,
+    "description": "A flam followed by a paradiddle pattern. Combines flam technique with paradiddle sticking.",
+    "sticking": "lR L R R rL R L L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "single-flammed-mill",
+    "name": "Single Flammed Mill",
+    "category": "flam",
+    "number": 21,
+    "difficulty": 3,
+    "description": "A flam followed by three alternating strokes where the last two are a double. A challenging flam rudiment.",
+    "sticking": "lR R L R rL L R L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "flam-paradiddle-diddle",
+    "name": "Flam Paradiddle-diddle",
+    "category": "flam",
+    "number": 22,
+    "difficulty": 3,
+    "description": "A flam followed by a paradiddle-diddle pattern. Combines flam grace notes with diddle sticking.",
+    "sticking": "lR L R R L L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "pataflafla",
+    "name": "Pataflafla",
+    "category": "flam",
+    "number": 23,
+    "difficulty": 3,
+    "description": "A combination of taps and flams creating a distinctive rhythmic pattern.",
+    "sticking": "lR L R rL rL R L lR",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 110
+    }
+  },
+  {
+    "id": "swiss-army-triplet",
+    "name": "Swiss Army Triplet",
+    "category": "flam",
+    "number": 24,
+    "difficulty": 3,
+    "description": "A flam followed by two single strokes in a triplet feel. Also known as the Swiss Triplet.",
+    "sticking": "lR R L rL L R",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "inverted-flam-tap",
+    "name": "Inverted Flam Tap",
+    "category": "flam",
+    "number": 25,
+    "difficulty": 3,
+    "description": "An unaccented tap followed by a flam, the inverse of the flam tap pattern.",
+    "sticking": "L lR R rL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 110
+    }
+  },
+  {
+    "id": "flam-drag",
+    "name": "Flam Drag",
+    "category": "flam",
+    "number": 26,
+    "difficulty": 3,
+    "description": "A flam followed by two grace notes (drag) and a primary stroke. Combines flam and drag techniques.",
+    "sticking": "lR L L R rL R R L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": true, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": true, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 110
+    }
+  },
+  {
+    "id": "drag",
+    "name": "Drag",
+    "category": "drag",
+    "number": 27,
+    "difficulty": 1,
+    "description": "Two grace notes (a ruff) followed by a primary accented stroke. The basic drag rudiment.",
+    "sticking": "llR rrL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 8,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "single-drag-tap",
+    "name": "Single Drag Tap",
+    "category": "drag",
+    "number": 28,
+    "difficulty": 2,
+    "description": "A drag followed by two alternating taps. The drag leads into a simple tap pattern.",
+    "sticking": "llR L rrL R",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "double-drag-tap",
+    "name": "Double Drag Tap",
+    "category": "drag",
+    "number": 29,
+    "difficulty": 2,
+    "description": "Two consecutive drags followed by a tap. Doubles the drag before the tap.",
+    "sticking": "llR llR L rrL rrL R",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 110
+    }
+  },
+  {
+    "id": "lesson-25",
+    "name": "Lesson 25",
+    "category": "drag",
+    "number": 30,
+    "difficulty": 3,
+    "description": "Two drags separated by a single tap, with the second drag resolving to a flam. A classic rudimental figure.",
+    "sticking": "llR L rrL R",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 110
+    }
+  },
+  {
+    "id": "single-dragadiddle",
+    "name": "Single Dragadiddle",
+    "category": "drag",
+    "number": 31,
+    "difficulty": 2,
+    "description": "A drag leading into a paradiddle pattern. Combines drag grace notes with diddle sticking.",
+    "sticking": "llR L R R rrL R L L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "drag-paradiddle-1",
+    "name": "Drag Paradiddle #1",
+    "category": "drag",
+    "number": 32,
+    "difficulty": 2,
+    "description": "A drag followed by a full paradiddle. The first of two drag paradiddle variations.",
+    "sticking": "R llR L R R L rrL R L L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        [],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 110
+    }
+  },
+  {
+    "id": "drag-paradiddle-2",
+    "name": "Drag Paradiddle #2",
+    "category": "drag",
+    "number": 33,
+    "difficulty": 3,
+    "description": "A more complex drag paradiddle with an additional tap before the drag. The second variation.",
+    "sticking": "R llR L R L R R L rrL R L R L L",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 110
+    }
+  },
+  {
+    "id": "single-ratamacue",
+    "name": "Single Ratamacue",
+    "category": "drag",
+    "number": 34,
+    "difficulty": 2,
+    "description": "A drag followed by two single strokes and an accented note. A foundational drag rudiment.",
+    "sticking": "llR L R L rrL R L R",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "double-ratamacue",
+    "name": "Double Ratamacue",
+    "category": "drag",
+    "number": 35,
+    "difficulty": 3,
+    "description": "Two consecutive drags leading into single strokes and an accent. An expanded ratamacue.",
+    "sticking": "llR llR L R L rrL rrL R L R",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        [],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 110
+    }
+  },
+  {
+    "id": "triple-ratamacue",
+    "name": "Triple Ratamacue",
+    "category": "drag",
+    "number": 36,
+    "difficulty": 3,
+    "description": "Three consecutive drags leading into single strokes and an accent. The most extended ratamacue.",
+    "sticking": "llR llR llR L R L rrL rrL rrL R L R",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        [],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "R", "accent": false, "grace": true, "flam": false, "buzz": false },
+          { "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }
+        ],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [],
+        []
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 100
+    }
+  },
+  {
+    "id": "single-paradiddle",
+    "name": "Single Paradiddle",
+    "category": "diddle",
+    "number": 37,
+    "difficulty": 1,
+    "description": "Two alternating singles followed by a double. The most fundamental paradiddle pattern.",
+    "sticking": "RLRR LRLL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "double-paradiddle",
+    "name": "Double Paradiddle",
+    "category": "diddle",
+    "number": 38,
+    "difficulty": 2,
+    "description": "Four alternating singles followed by a double. Extends the paradiddle with extra singles.",
+    "sticking": "RLRLRR LRLRLL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "triple-paradiddle",
+    "name": "Triple Paradiddle",
+    "category": "diddle",
+    "number": 39,
+    "difficulty": 2,
+    "description": "Six alternating singles followed by a double. The longest standard paradiddle variation.",
+    "sticking": "RLRLRLRR LRLRLRLL",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 16,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  },
+  {
+    "id": "paradiddle-diddle",
+    "name": "Paradiddle-Diddle",
+    "category": "diddle",
+    "number": 40,
+    "difficulty": 2,
+    "description": "Two alternating singles followed by two doubles. Often used in jazz and swing patterns.",
+    "sticking": "RLRRLL LRLLRR",
+    "pattern": {
+      "timeSignature": [4, 4],
+      "subdivision": 12,
+      "steps": [
+        [{ "hand": "R", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": true, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "L", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }],
+        [{ "hand": "R", "accent": false, "grace": false, "flam": false, "buzz": false }]
+      ]
+    },
+    "tempo": {
+      "startBpm": 60,
+      "targetBpm": 120
+    }
+  }
+]

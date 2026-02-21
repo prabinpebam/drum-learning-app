@@ -1,0 +1,48 @@
+/* ========================================
+   Dark Theme — Default
+   ======================================== */
+
+:root[data-theme="dark"] {
+  --bg-base:       var(--gray-1000);
+  --bg-surface:    var(--gray-950);
+  --bg-elevated:   var(--gray-800);
+  --bg-overlay:    var(--gray-700);
+  --bg-hover:      var(--gray-600);
+  --bg-active:     var(--gray-500);
+
+  --text-primary:   var(--gray-50);
+  --text-secondary: var(--gray-200);
+  --text-tertiary:  var(--gray-400);
+  --text-disabled:  var(--gray-500);
+
+  --border-default: var(--gray-800);
+  --border-strong:  var(--gray-600);
+  --border-focus:   var(--orange-500);
+
+  --accent-primary:       var(--orange-500);
+  --accent-primary-hover: var(--orange-400);
+  --accent-primary-dim:   var(--orange-700);
+
+  --color-success:     var(--green-400);
+  --color-success-dim: var(--green-600);
+  --color-warning:     var(--yellow-400);
+  --color-warning-dim: var(--yellow-600);
+  --color-error:       var(--red-300);
+  --color-error-dim:   var(--red-600);
+  --color-info:        var(--blue-400);
+  --color-info-dim:    var(--blue-600);
+
+  --scrollbar-track:       var(--gray-950);
+  --scrollbar-thumb:       var(--gray-700);
+  --scrollbar-thumb-hover: var(--gray-600);
+
+  --text-on-accent: #FFFFFF;
+  --shadow-color:   rgba(0, 0, 0, 0.5);
+  --focus-ring-color: rgba(255, 107, 43, 0.2);
+
+  --input-bg:          var(--gray-900);
+  --input-border:      var(--gray-700);
+  --input-focus:       var(--orange-500);
+  --input-text:        var(--gray-50);
+  --input-placeholder: var(--gray-400);
+}

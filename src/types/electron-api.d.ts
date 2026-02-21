@@ -36,6 +36,11 @@ export interface ElectronAPI {
 
   // Platform info
   getAppVersion: () => Promise<string>;
+
+  // Window Controls
+  minimizeWindow: () => void;
+  maximizeWindow: () => void;
+  closeWindow: () => void;
 }
 
 declare global {

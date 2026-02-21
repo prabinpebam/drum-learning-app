@@ -17,6 +17,9 @@ function createWindow(): void {
     minHeight: 768,
     title: 'DrumFlow',
     icon: iconPath,
+    frame: false,
+    titleBarStyle: 'hidden',
+    autoHideMenuBar: true,
     webPreferences: {
       preload: path.join(__dirname, '../preload/preload.js'),
       contextIsolation: true,
@@ -25,6 +28,8 @@ function createWindow(): void {
       webSecurity: true,
     },
   });
+
+  mainWindow.setMenuBarVisibility(false);
 
   // Set CSP headers
   session.defaultSession.webRequest.onHeadersReceived((details, callback) => {
@@ -99,6 +104,22 @@ function createWindow(): void {
 // App version IPC
 ipcMain.handle('app:get-version', () => {
   return app.getVersion();
+});
+
+// Window control IPC
+ipcMain.on('window:minimize', (event) => {
+  BrowserWindow.fromWebContents(event.sender)?.minimize();
+});
+
+ipcMain.on('window:maximize', (event) => {
+  const win = BrowserWindow.fromWebContents(event.sender);
+  if (win) {
+    win.isMaximized() ? win.unmaximize() : win.maximize();
+  }
+});
+
+ipcMain.on('window:close', (event) => {
+  BrowserWindow.fromWebContents(event.sender)?.close();
 });
 
 app.whenReady().then(() => {

@@ -77,4 +77,12 @@ contextBridge.exposeInMainWorld('electronAPI', {
   // Platform
   getAppVersion: (): Promise<string> =>
     ipcRenderer.invoke('app:get-version'),
+
+  // Window Controls
+  minimizeWindow: (): void =>
+    ipcRenderer.send(IPC_CHANNELS.WINDOW_MINIMIZE),
+  maximizeWindow: (): void =>
+    ipcRenderer.send(IPC_CHANNELS.WINDOW_MAXIMIZE),
+  closeWindow: (): void =>
+    ipcRenderer.send(IPC_CHANNELS.WINDOW_CLOSE),
 });

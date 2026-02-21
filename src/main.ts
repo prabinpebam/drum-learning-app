@@ -220,7 +220,20 @@ function renderPage(pageId: string): void {
 
 // --- Init ---
 
+function setupTitlebar(): void {
+  document.getElementById('tb-minimize')?.addEventListener('click', () => {
+    window.electronAPI.minimizeWindow();
+  });
+  document.getElementById('tb-maximize')?.addEventListener('click', () => {
+    window.electronAPI.maximizeWindow();
+  });
+  document.getElementById('tb-close')?.addEventListener('click', () => {
+    window.electronAPI.closeWindow();
+  });
+}
+
 async function init(): Promise<void> {
+  setupTitlebar();
   await initTheme();
   setupThemeToggle();
 

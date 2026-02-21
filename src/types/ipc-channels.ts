@@ -43,6 +43,11 @@ export const IPC_CHANNELS = {
   // Data Export/Import
   DATA_EXPORT: 'data:export',
   DATA_IMPORT: 'data:import',
+
+  // Window Controls
+  WINDOW_MINIMIZE: 'window:minimize',
+  WINDOW_MAXIMIZE: 'window:maximize',
+  WINDOW_CLOSE: 'window:close',
 } as const;
 
 export type IpcChannelName = (typeof IPC_CHANNELS)[keyof typeof IPC_CHANNELS];

@@ -51,7 +51,7 @@ export function renderLessonsPage(container: HTMLElement): void {
 
         <div class="lessons__input-area">
           <textarea id="chat-input" class="input lessons__textarea"
-            placeholder="Ask DrumFlow AI..." rows="2"></textarea>
+            placeholder="Ask DrumFlow AI..." rows="1"></textarea>
           <button class="btn btn--primary" id="send-btn">
             <i class="fas fa-paper-plane"></i>
           </button>
@@ -74,11 +74,17 @@ function wireEvents(): void {
 
   // Send message
   document.getElementById('send-btn')?.addEventListener('click', sendMessage);
-  document.getElementById('chat-input')?.addEventListener('keydown', (e) => {
+  const chatInput = document.getElementById('chat-input') as HTMLTextAreaElement | null;
+  chatInput?.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && !e.shiftKey) {
       e.preventDefault();
       sendMessage();
     }
+  });
+
+  // Auto-grow textarea
+  chatInput?.addEventListener('input', () => {
+    autoGrowTextarea(chatInput);
   });
 
   // Suggested prompts
@@ -214,6 +220,8 @@ async function sendMessage(): Promise<void> {
 
   const userText = input.value.trim();
   input.value = '';
+  input.style.height = '';
+  autoGrowTextarea(input);
 
   // Create new conversation if needed
   if (!activeConversation) {
@@ -323,6 +331,12 @@ function formatMessageContent(content: string): string {
 
 function escapeAttr(str: string): string {
   return str.replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+}
+
+function autoGrowTextarea(textarea: HTMLTextAreaElement): void {
+  textarea.style.height = 'auto';
+  const maxHeight = 168; // ~7 lines
+  textarea.style.height = Math.min(textarea.scrollHeight, maxHeight) + 'px';
 }
 
 function formatRelativeDate(iso: string): string {

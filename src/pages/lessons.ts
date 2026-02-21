@@ -87,6 +87,22 @@ function wireEvents(): void {
     autoGrowTextarea(chatInput);
   });
 
+  // Code block copy buttons (event delegation — survives re-renders)
+  document.getElementById('chat-messages')?.addEventListener('click', (e) => {
+    const copyBtn = (e.target as HTMLElement).closest('[data-copy-code]') as HTMLElement;
+    if (!copyBtn) return;
+    const codeId = copyBtn.dataset.copyCode;
+    const codeEl = codeId ? document.getElementById(codeId) : null;
+    if (!codeEl) return;
+    navigator.clipboard.writeText(codeEl.textContent || '').then(() => {
+      const icon = copyBtn.querySelector('i');
+      if (icon) {
+        icon.className = 'fas fa-check';
+        setTimeout(() => { icon.className = 'fas fa-copy'; }, 2000);
+      }
+    });
+  });
+
   // Suggested prompts
   document.getElementById('suggested-prompts')?.addEventListener('click', (e) => {
     const btn = (e.target as HTMLElement).closest('[data-prompt]') as HTMLElement;
@@ -98,6 +114,7 @@ function wireEvents(): void {
       }
     }
   });
+
 }
 
 async function loadConversations(): Promise<void> {
@@ -205,7 +222,7 @@ function renderChat(): void {
         <div class="lessons__message-avatar">
           <i class="fas fa-${m.role === 'user' ? 'user' : 'robot'}"></i>
         </div>
-        <div class="lessons__message-content">${formatMessageContent(m.content)}</div>
+        <div class="lessons__message-content">${m.role === 'user' ? formatUserContent(m.content) : renderMarkdown(m.content)}</div>
       </div>
     `)
     .join('');
@@ -247,6 +264,9 @@ async function sendMessage(): Promise<void> {
 
   // Show streaming indicator
   isStreaming = true;
+  const sendBtn = document.getElementById('send-btn') as HTMLButtonElement | null;
+  if (sendBtn) sendBtn.disabled = true;
+
   const messagesEl = document.getElementById('chat-messages');
   if (messagesEl) {
     const streamDiv = document.createElement('div');
@@ -254,7 +274,7 @@ async function sendMessage(): Promise<void> {
     streamDiv.id = 'streaming-message';
     streamDiv.innerHTML = `
       <div class="lessons__message-avatar"><i class="fas fa-robot"></i></div>
-      <div class="lessons__message-content lessons__streaming">Thinking...</div>
+      <div class="lessons__message-content lessons__streaming"><div class="chat-typing"><span class="chat-typing__dot"></span><span class="chat-typing__dot"></span><span class="chat-typing__dot"></span></div></div>
     `;
     messagesEl.appendChild(streamDiv);
     messagesEl.scrollTop = messagesEl.scrollHeight;
@@ -267,7 +287,8 @@ async function sendMessage(): Promise<void> {
     streamedContent += token;
     const streamEl = document.querySelector('#streaming-message .lessons__message-content');
     if (streamEl) {
-      streamEl.innerHTML = formatMessageContent(streamedContent);
+      streamEl.classList.add('lessons__streaming');
+      streamEl.innerHTML = renderMarkdown(streamedContent);
       const messagesEl = document.getElementById('chat-messages');
       if (messagesEl) messagesEl.scrollTop = messagesEl.scrollHeight;
     }
@@ -284,6 +305,7 @@ async function sendMessage(): Promise<void> {
   }
 
   isStreaming = false;
+  if (sendBtn) sendBtn.disabled = false;
 
   // Show error toast if API call failed
   if (result.error) {
@@ -315,18 +337,161 @@ async function sendMessage(): Promise<void> {
   await loadConversations();
 
   renderChat();
+
+  // Re-focus textarea after send completes
+  (document.getElementById('chat-input') as HTMLTextAreaElement | null)?.focus();
 }
 
-function formatMessageContent(content: string): string {
-  // Basic markdown-like formatting
-  return content
+function escapeHtml(str: string): string {
+  return str
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
     .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function formatInline(text: string): string {
+  return text
     .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
     .replace(/\*(.*?)\*/g, '<em>$1</em>')
-    .replace(/`(.*?)`/g, '<code>$1</code>')
-    .replace(/\n/g, '<br>');
+    .replace(/`([^`]+)`/g, '<code class="chat-inline-code">$1</code>');
+}
+
+function formatUserContent(content: string): string {
+  return escapeHtml(content).replace(/\n/g, '<br>');
+}
+
+let codeBlockCounter = 0;
+
+function renderMarkdown(content: string): string {
+  const lines = content.split('\n');
+  const out: string[] = [];
+  let i = 0;
+
+  while (i < lines.length) {
+    const line = lines[i];
+
+    // Fenced code block
+    const fenceMatch = line.match(/^```(\w*)/);
+    if (fenceMatch) {
+      const lang = escapeHtml(fenceMatch[1] || '');
+      const codeLines: string[] = [];
+      i++;
+      while (i < lines.length && !lines[i].startsWith('```')) {
+        codeLines.push(lines[i]);
+        i++;
+      }
+      i++; // skip closing ```
+      const codeId = `code-${++codeBlockCounter}`;
+      const langLabel = lang ? `<span class="chat-codeblock__lang">${lang}</span>` : '';
+      out.push(
+        `<div class="chat-codeblock">` +
+          `<div class="chat-codeblock__header">${langLabel}<button class="chat-codeblock__copy" data-copy-code="${codeId}" title="Copy code"><i class="fas fa-copy"></i></button></div>` +
+          `<pre><code id="${codeId}">${escapeHtml(codeLines.join('\n'))}</code></pre>` +
+        `</div>`
+      );
+      continue;
+    }
+
+    // Horizontal rule
+    if (/^(---|\*\*\*|___)\s*$/.test(line.trim())) {
+      out.push('<hr>');
+      i++;
+      continue;
+    }
+
+    // Heading
+    const headingMatch = line.match(/^(#{1,4})\s+(.+)/);
+    if (headingMatch) {
+      const level = Math.min(headingMatch[1].length + 1, 5); // # → h2, ## → h3, etc.
+      out.push(`<h${level}>${formatInline(escapeHtml(headingMatch[2]))}</h${level}>`);
+      i++;
+      continue;
+    }
+
+    // Table (line with pipes)
+    if (/^\|.*\|/.test(line.trim())) {
+      const tableRows: string[][] = [];
+      let hasSeparator = false;
+      while (i < lines.length && /^\|.*\|/.test(lines[i].trim())) {
+        const row = lines[i].trim()
+          .replace(/^\|/, '').replace(/\|$/, '')
+          .split('|').map((c) => c.trim());
+        if (/^[\s:|-]+$/.test(lines[i].replace(/\|/g, ''))) {
+          hasSeparator = true;
+        } else {
+          tableRows.push(row);
+        }
+        i++;
+      }
+      let tableHtml = '<table>';
+      if (hasSeparator && tableRows.length > 0) {
+        const headerRow = tableRows.shift()!;
+        tableHtml += '<thead><tr>' + headerRow.map((c) => `<th>${formatInline(escapeHtml(c))}</th>`).join('') + '</tr></thead>';
+      }
+      tableHtml += '<tbody>' + tableRows.map((row) =>
+        '<tr>' + row.map((c) => `<td>${formatInline(escapeHtml(c))}</td>`).join('') + '</tr>'
+      ).join('') + '</tbody></table>';
+      out.push(tableHtml);
+      continue;
+    }
+
+    // Unordered list
+    if (/^[\s]*[-*+]\s+/.test(line)) {
+      const listItems: string[] = [];
+      while (i < lines.length && /^[\s]*[-*+]\s+/.test(lines[i])) {
+        listItems.push(lines[i].replace(/^[\s]*[-*+]\s+/, ''));
+        i++;
+      }
+      out.push('<ul>' + listItems.map((item) => `<li>${formatInline(escapeHtml(item))}</li>`).join('') + '</ul>');
+      continue;
+    }
+
+    // Ordered list
+    if (/^[\s]*\d+[.)]\s+/.test(line)) {
+      const listItems: string[] = [];
+      while (i < lines.length && /^[\s]*\d+[.)]\s+/.test(lines[i])) {
+        listItems.push(lines[i].replace(/^[\s]*\d+[.)]\s+/, ''));
+        i++;
+      }
+      out.push('<ol>' + listItems.map((item) => `<li>${formatInline(escapeHtml(item))}</li>`).join('') + '</ol>');
+      continue;
+    }
+
+    // Blockquote
+    if (/^>\s?/.test(line)) {
+      const quoteLines: string[] = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) {
+        quoteLines.push(lines[i].replace(/^>\s?/, ''));
+        i++;
+      }
+      out.push(`<blockquote>${formatInline(escapeHtml(quoteLines.join('\n')))}</blockquote>`);
+      continue;
+    }
+
+    // Empty line
+    if (line.trim() === '') {
+      i++;
+      continue;
+    }
+
+    // Paragraph — collect consecutive non-empty, non-special lines
+    const paraLines: string[] = [];
+    while (i < lines.length && lines[i].trim() !== '' &&
+           !lines[i].match(/^```/) &&
+           !lines[i].match(/^#{1,4}\s/) &&
+           !lines[i].match(/^\|.*\|/) &&
+           !lines[i].match(/^[\s]*[-*+]\s+/) &&
+           !lines[i].match(/^[\s]*\d+[.)]\s+/) &&
+           !lines[i].match(/^>\s?/) &&
+           !lines[i].match(/^(---|\*\*\*|___)\s*$/)) {
+      paraLines.push(lines[i]);
+      i++;
+    }
+    out.push(`<p>${formatInline(escapeHtml(paraLines.join('\n')))}</p>`);
+  }
+
+  return out.join('');
 }
 
 function escapeAttr(str: string): string {
